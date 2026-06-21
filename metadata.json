@@ -1,0 +1,6 @@
+{
+  "name": "Bulk Mail Sender",
+  "description": "A modern backend-powered bulk email campaigns dashboard featuring rich-text compose, CSV recipient imports, rate limits, and real-time delivery logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
